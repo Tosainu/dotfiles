@@ -2,7 +2,6 @@
   font-family: monospace;
   font-size: 14px;
   font-weight: bold;
-  color: rgb(236, 239, 244);
   border: none;
   border-radius: 0;
 }
@@ -10,11 +9,13 @@
 #waybar {
   background-color: rgba(46, 52, 64, 0.5);
   box-shadow: none;
+  color: rgb(236, 239, 244);
 }
 
 tooltip {
   background-color: rgba(46, 52, 64, 0.6);
   border: 1px solid rgba(76, 86, 106, 0.5);
+  color: rgb(236, 239, 244);
 }
 
 #custom-archlinux {
@@ -69,6 +70,10 @@ tooltip {
 #idle_inhibitor.activated {
   background-color: rgba(208, 135, 112, 0.9);
   color: rgba(46, 52, 64, 0.8);
+}
+
+#tray {
+  color: rgb(236, 239, 244);
 }
 
 #tray > .passive {
